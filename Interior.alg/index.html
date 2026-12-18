@@ -1,6 +1,1150 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta http-equiv="refresh" content="0;url=/Interior.alg/index.xml" />
-  </head>
-</html>
+<html
+lang="en"><head><meta
+charset="utf-8"><meta
+property="og:title"
+content="Interior Algebras (\mathfrak {Interior}{\operatorname -}\mathsf {Alg})"><meta
+property="og:description"
+content="A \mathfrak {Interior}-algebra consists of \mathsf {A} \colon \mathsf {Set} \mathsf {meet} \colon \mathsf {A} \to \mathsf {A} \to \mathsf {A} \mathsf {join}…"><meta
+property="og:image"
+content="https://genalg.info/og-image.png"><meta
+property="og:image:width"
+content="1200"><meta
+property="og:image:height"
+content="630"><meta
+property="og:type"
+content="article"><meta
+name="viewport"
+content="width=device-width, initial-scale=1.0"><meta
+name="description"
+content="A \mathfrak {Interior}-algebra consists of \mathsf {A} \colon \mathsf {Set} \mathsf {meet} \colon \mathsf {A} \to \mathsf {A} \to \mathsf {A} \mathsf {join}…"><link
+rel="icon"
+sizes="any"
+href="/favicon.ico"><link
+rel="icon"
+type="image/png"
+sizes="32x32"
+href="/favicon-32x32.png"><link
+rel="icon"
+type="image/png"
+sizes="16x16"
+href="/favicon-16x16.png"><link
+rel="apple-touch-icon"
+href="/apple-touch-icon.png"><link
+rel="preload"
+as="font"
+type="font/woff2"
+crossorigin="anonymous"
+href="/fonts/inria-sans-v14-latin_latin-ext-regular.woff2"><link
+rel="preload"
+as="font"
+type="font/woff2"
+crossorigin="anonymous"
+href="/fonts/inria-sans-v14-latin_latin-ext-300.woff2"><link
+rel="preload"
+as="font"
+type="font/woff2"
+crossorigin="anonymous"
+href="/fonts/inria-sans-v14-latin_latin-ext-700.woff2"><script
+type="module">window.manifestHref = '/forest.json';</script><link
+rel="stylesheet"
+href="/style.css"><link
+rel="stylesheet"
+href="/katex.min.css"><script
+src="/katex.min.js"
+defer></script><script
+type="module"
+src="/min.js"></script><title>Interior Algebras (\mathfrak {Interior}{\operatorname -}\mathsf {Alg})</title></head><body><div
+id="main-wrapper"><header
+class="header"><nav
+id="home-link"
+class="nav"><div
+class="logo"><a
+href="/index"
+title="home"
+data-hx-target="#main-wrapper"
+data-hx-swap="morph:innerHTML show:window:top">« Home</a></div></nav></header><main
+id="grid-wrapper"><article><section
+class="block"><header><h1><span
+class="taxon">Definition. </span>Interior Algebras (<span
+class="katex-math"
+data-display="inline"
+data-tex="\mathfrak {Interior}{\operatorname -}\mathsf {Alg}">\mathfrak {Interior}{\operatorname -}\mathsf {Alg}</span>) <a
+class="slug"
+href="/Interior.alg">[Interior.alg]</a></h1><div
+class="metadata"><ul><li
+class="meta-item">May 23, 2026</li></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">A <strong><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathfrak {Interior}">\mathfrak {Interior}</span>-algebra</strong> consists of
+<ul><li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {A} \colon  \mathsf {Set}">\mathsf {A} \colon  \mathsf {Set}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {meet} \colon  \mathsf {A} \to  \mathsf {A} \to  \mathsf {A}">\mathsf {meet} \colon  \mathsf {A} \to  \mathsf {A} \to  \mathsf {A}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {join} \colon  \mathsf {A} \to  \mathsf {A} \to  \mathsf {A}">\mathsf {join} \colon  \mathsf {A} \to  \mathsf {A} \to  \mathsf {A}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {not} \colon  \mathsf {A} \to  \mathsf {A}">\mathsf {not} \colon  \mathsf {A} \to  \mathsf {A}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {top} \colon  \mathsf {A}">\mathsf {top} \colon  \mathsf {A}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {bot} \colon  \mathsf {A}">\mathsf {bot} \colon  \mathsf {A}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {meetAssoc} \colon  \{a \;b \;c \colon  \mathsf {A}\}">\mathsf {meetAssoc} \colon  \{a \;b \;c \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {meet}\;a\;\lparen {}\mathsf {meet}\;b\;c\rparen {}\;=\;\mathsf {meet}\;\lparen {}\mathsf {meet}\;a\;b\rparen {}\;c"> \to  \mathsf {meet}\;a\;\lparen {}\mathsf {meet}\;b\;c\rparen {}\;=\;\mathsf {meet}\;\lparen {}\mathsf {meet}\;a\;b\rparen {}\;c</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {meetComm} \colon  \{a \;b \colon  \mathsf {A}\}">\mathsf {meetComm} \colon  \{a \;b \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {meet}\;a\;b\;=\;\mathsf {meet}\;b\;a"> \to  \mathsf {meet}\;a\;b\;=\;\mathsf {meet}\;b\;a</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {meetIdent} \colon  \{a \colon  \mathsf {A}\}">\mathsf {meetIdent} \colon  \{a \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {meet}\;a\;\mathsf {top}\;=\;a"> \to  \mathsf {meet}\;a\;\mathsf {top}\;=\;a</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {meetCompl} \colon  \{a \colon  \mathsf {A}\}">\mathsf {meetCompl} \colon  \{a \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {meet}\;a\;\lparen {}\mathsf {not}\;a\rparen {}\;=\;\mathsf {bot}"> \to  \mathsf {meet}\;a\;\lparen {}\mathsf {not}\;a\rparen {}\;=\;\mathsf {bot}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {joinAssoc} \colon  \{a \;b \;c \colon  \mathsf {A}\}">\mathsf {joinAssoc} \colon  \{a \;b \;c \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {join}\;a\;\lparen {}\mathsf {join}\;b\;c\rparen {}\;=\;\mathsf {join}\;\lparen {}\mathsf {join}\;a\;b\rparen {}\;c"> \to  \mathsf {join}\;a\;\lparen {}\mathsf {join}\;b\;c\rparen {}\;=\;\mathsf {join}\;\lparen {}\mathsf {join}\;a\;b\rparen {}\;c</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {joinComm} \colon  \{a \;b \colon  \mathsf {A}\}">\mathsf {joinComm} \colon  \{a \;b \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {join}\;a\;b\;=\;\mathsf {join}\;b\;a"> \to  \mathsf {join}\;a\;b\;=\;\mathsf {join}\;b\;a</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {joinIdent} \colon  \{a \colon  \mathsf {A}\}">\mathsf {joinIdent} \colon  \{a \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {join}\;a\;\mathsf {bot}\;=\;a"> \to  \mathsf {join}\;a\;\mathsf {bot}\;=\;a</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {joinCompl} \colon  \{a \colon  \mathsf {A}\}">\mathsf {joinCompl} \colon  \{a \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {join}\;a\;\lparen {}\mathsf {not}\;a\rparen {}\;=\;\mathsf {top}"> \to  \mathsf {join}\;a\;\lparen {}\mathsf {not}\;a\rparen {}\;=\;\mathsf {top}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {distr}_1 \colon  \{a \;b \;c \colon  \mathsf {A}\}">\mathsf {distr}_1 \colon  \{a \;b \;c \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {meet}\;a\;\lparen {}\mathsf {join}\;b\;c\rparen {}\;=\;\mathsf {join}\;\lparen {}\mathsf {meet}\;a\;b\rparen {}\;\lparen {}\mathsf {meet}\;a\;c\rparen {}"> \to  \mathsf {meet}\;a\;\lparen {}\mathsf {join}\;b\;c\rparen {}\;=\;\mathsf {join}\;\lparen {}\mathsf {meet}\;a\;b\rparen {}\;\lparen {}\mathsf {meet}\;a\;c\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {distr}_2 \colon  \{a \;b \;c \colon  \mathsf {A}\}">\mathsf {distr}_2 \colon  \{a \;b \;c \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {join}\;a\;\lparen {}\mathsf {meet}\;b\;c\rparen {}\;=\;\mathsf {meet}\;\lparen {}\mathsf {join}\;a\;b\rparen {}\;\lparen {}\mathsf {join}\;a\;c\rparen {}"> \to  \mathsf {join}\;a\;\lparen {}\mathsf {meet}\;b\;c\rparen {}\;=\;\mathsf {meet}\;\lparen {}\mathsf {join}\;a\;b\rparen {}\;\lparen {}\mathsf {join}\;a\;c\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {absorb}_1 \colon  \{a \;b \colon  \mathsf {A}\}">\mathsf {absorb}_1 \colon  \{a \;b \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {meet}\;a\;\lparen {}\mathsf {join}\;a\;b\rparen {}\;=\;a"> \to  \mathsf {meet}\;a\;\lparen {}\mathsf {join}\;a\;b\rparen {}\;=\;a</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {absorb}_2 \colon  \{a \;b \colon  \mathsf {A}\}">\mathsf {absorb}_2 \colon  \{a \;b \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {join}\;a\;\lparen {}\mathsf {meet}\;a\;b\rparen {}\;=\;a"> \to  \mathsf {join}\;a\;\lparen {}\mathsf {meet}\;a\;b\rparen {}\;=\;a</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {inter} \colon  \mathsf {A} \to  \mathsf {A}">\mathsf {inter} \colon  \mathsf {A} \to  \mathsf {A}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {interSub} \colon  \{a \colon  \mathsf {A}\}">\mathsf {interSub} \colon  \{a \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {meet}\;\lparen {}\mathsf {inter}\;a\rparen {}\;a\;=\;\mathsf {inter}\;a"> \to  \mathsf {meet}\;\lparen {}\mathsf {inter}\;a\rparen {}\;a\;=\;\mathsf {inter}\;a</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {interIdem} \colon  \{a \colon  \mathsf {A}\}">\mathsf {interIdem} \colon  \{a \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {inter}\;\lparen {}\mathsf {inter}\;a\rparen {}\;=\;\mathsf {inter}\;a"> \to  \mathsf {inter}\;\lparen {}\mathsf {inter}\;a\rparen {}\;=\;\mathsf {inter}\;a</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {interMeet} \colon  \{a \;b \colon  \mathsf {A}\}">\mathsf {interMeet} \colon  \{a \;b \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {inter}\;\lparen {}\mathsf {meet}\;a\;b\rparen {}\;=\;\mathsf {meet}\;\lparen {}\mathsf {inter}\;a\rparen {}\;\lparen {}\mathsf {inter}\;b\rparen {}"> \to  \mathsf {inter}\;\lparen {}\mathsf {meet}\;a\;b\rparen {}\;=\;\mathsf {meet}\;\lparen {}\mathsf {inter}\;a\rparen {}\;\lparen {}\mathsf {inter}\;b\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {interTop} \colon  \mathsf {inter}\;\mathsf {top}\;=\;\mathsf {top}">\mathsf {interTop} \colon  \mathsf {inter}\;\mathsf {top}\;=\;\mathsf {top}</span></li></ul></p></div></section><footer><section
+class="block"><header><h1><span
+class="taxon"></span>Context </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><section
+class="block"
+data-taxon="GAT"
+id="id-https-3a-2f-2fgenalg-2einfo-2fInterior-2f"><header><h1><span
+class="taxon">GAT. </span>Interior Algebras (<span
+class="katex-math"
+data-display="inline"
+data-tex="\mathfrak {Interior}">\mathfrak {Interior}</span>) <a
+class="slug"
+href="/Interior">[Interior]</a></h1><div
+class="metadata"><ul><li
+class="meta-item">May 23, 2026</li></ul></div></header><div
+class="mainmatter collapsed"><section
+class="block hide-metadata"
+data-taxon="Definition"
+id="id-https-3a-2f-2fgenalg-2einfo-2fInterior-2esig"><header><h1><span
+class="taxon">Definition. </span>GAT signature: Interior Algebras (<span
+class="katex-math"
+data-display="inline"
+data-tex="\mathfrak {Interior}">\mathfrak {Interior}</span>) <a
+class="slug"
+href="/Interior.sig">[Interior.sig]</a></h1><div
+class="metadata"><ul><li
+class="meta-item">May 23, 2026</li></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">The GAT <span
+class="katex-math"
+data-display="inline"
+data-tex="\mathfrak {Interior}">\mathfrak {Interior}</span> is given by the signature
+<ul
+style="list-style-type:'▷  ';list-style-position: inside;">
+<li
+style="list-style-type:'◇';list-style-position: outside;"></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {U}">\mathsf {U}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;0\;\lparen {}">\Pi \;0\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;1\;\lparen {}">\Pi \;1\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {El}\;2\rparen {}\rparen {}">\mathsf {El}\;2\rparen {}\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;1\;\lparen {}">\Pi \;1\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;2\;\lparen {}">\Pi \;2\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {El}\;3\rparen {}\rparen {}">\mathsf {El}\;3\rparen {}\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;2\;\lparen {}">\Pi \;2\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {El}\;3\rparen {}">\mathsf {El}\;3\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {El}\;3">\mathsf {El}\;3</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {El}\;4">\mathsf {El}\;4</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;5\;\lparen {}">\Pi \;5\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;6\;\lparen {}">\Pi \;6\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;7\;\lparen {}">\Pi \;7\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {Eq}\;">\mathsf {Eq}\;</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\;\lparen {}7\;@\;2\;@\;\lparen {}7\;@\;1\;@\;0\rparen {}\rparen {}\;">\;\lparen {}7\;@\;2\;@\;\lparen {}7\;@\;1\;@\;0\rparen {}\rparen {}\;</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\;\lparen {}7\;@\;\lparen {}7\;@\;2\;@\;1\rparen {}\;@\;0\rparen {}\rparen {}\rparen {}\rparen {}">\;\lparen {}7\;@\;\lparen {}7\;@\;2\;@\;1\rparen {}\;@\;0\rparen {}\rparen {}\rparen {}\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;6\;\lparen {}">\Pi \;6\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;7\;\lparen {}">\Pi \;7\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {Eq}\;">\mathsf {Eq}\;</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\;\lparen {}7\;@\;1\;@\;0\rparen {}\;">\;\lparen {}7\;@\;1\;@\;0\rparen {}\;</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\;\lparen {}7\;@\;0\;@\;1\rparen {}\rparen {}\rparen {}">\;\lparen {}7\;@\;0\;@\;1\rparen {}\rparen {}\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;7\;\lparen {}">\Pi \;7\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {Eq}\;">\mathsf {Eq}\;</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\;\lparen {}7\;@\;0\;@\;4\rparen {}\;">\;\lparen {}7\;@\;0\;@\;4\rparen {}\;</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\;0\rparen {}">\;0\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;8\;\lparen {}">\Pi \;8\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {Eq}\;">\mathsf {Eq}\;</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\;\lparen {}8\;@\;0\;@\;\lparen {}6\;@\;0\rparen {}\rparen {}\;">\;\lparen {}8\;@\;0\;@\;\lparen {}6\;@\;0\rparen {}\rparen {}\;</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\;4\rparen {}">\;4\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;9\;\lparen {}">\Pi \;9\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;10\;\lparen {}">\Pi \;10\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;11\;\lparen {}">\Pi \;11\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {Eq}\;">\mathsf {Eq}\;</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\;\lparen {}10\;@\;2\;@\;\lparen {}10\;@\;1\;@\;0\rparen {}\rparen {}\;">\;\lparen {}10\;@\;2\;@\;\lparen {}10\;@\;1\;@\;0\rparen {}\rparen {}\;</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\;\lparen {}10\;@\;\lparen {}10\;@\;2\;@\;1\rparen {}\;@\;0\rparen {}\rparen {}\rparen {}\rparen {}">\;\lparen {}10\;@\;\lparen {}10\;@\;2\;@\;1\rparen {}\;@\;0\rparen {}\rparen {}\rparen {}\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;10\;\lparen {}">\Pi \;10\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;11\;\lparen {}">\Pi \;11\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {Eq}\;">\mathsf {Eq}\;</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\;\lparen {}10\;@\;1\;@\;0\rparen {}\;">\;\lparen {}10\;@\;1\;@\;0\rparen {}\;</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\;\lparen {}10\;@\;0\;@\;1\rparen {}\rparen {}\rparen {}">\;\lparen {}10\;@\;0\;@\;1\rparen {}\rparen {}\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;11\;\lparen {}">\Pi \;11\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {Eq}\;">\mathsf {Eq}\;</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\;\lparen {}10\;@\;0\;@\;7\rparen {}\;">\;\lparen {}10\;@\;0\;@\;7\rparen {}\;</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\;0\rparen {}">\;0\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;12\;\lparen {}">\Pi \;12\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {Eq}\;">\mathsf {Eq}\;</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\;\lparen {}11\;@\;0\;@\;\lparen {}10\;@\;0\rparen {}\rparen {}\;">\;\lparen {}11\;@\;0\;@\;\lparen {}10\;@\;0\rparen {}\rparen {}\;</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\;9\rparen {}">\;9\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;13\;\lparen {}">\Pi \;13\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;14\;\lparen {}">\Pi \;14\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;15\;\lparen {}">\Pi \;15\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {Eq}\;">\mathsf {Eq}\;</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\;\lparen {}15\;@\;2\;@\;\lparen {}14\;@\;1\;@\;0\rparen {}\rparen {}\;">\;\lparen {}15\;@\;2\;@\;\lparen {}14\;@\;1\;@\;0\rparen {}\rparen {}\;</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\;\lparen {}14\;@\;\lparen {}15\;@\;2\;@\;1\rparen {}\;@\;\lparen {}15\;@\;2\;@\;0\rparen {}\rparen {}\rparen {}\rparen {}\rparen {}">\;\lparen {}14\;@\;\lparen {}15\;@\;2\;@\;1\rparen {}\;@\;\lparen {}15\;@\;2\;@\;0\rparen {}\rparen {}\rparen {}\rparen {}\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;14\;\lparen {}">\Pi \;14\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;15\;\lparen {}">\Pi \;15\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;16\;\lparen {}">\Pi \;16\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {Eq}\;">\mathsf {Eq}\;</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\;\lparen {}15\;@\;2\;@\;\lparen {}16\;@\;1\;@\;0\rparen {}\rparen {}\;">\;\lparen {}15\;@\;2\;@\;\lparen {}16\;@\;1\;@\;0\rparen {}\rparen {}\;</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\;\lparen {}16\;@\;\lparen {}15\;@\;2\;@\;1\rparen {}\;@\;\lparen {}15\;@\;2\;@\;0\rparen {}\rparen {}\rparen {}\rparen {}\rparen {}">\;\lparen {}16\;@\;\lparen {}15\;@\;2\;@\;1\rparen {}\;@\;\lparen {}15\;@\;2\;@\;0\rparen {}\rparen {}\rparen {}\rparen {}\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;15\;\lparen {}">\Pi \;15\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;16\;\lparen {}">\Pi \;16\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {Eq}\;">\mathsf {Eq}\;</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\;\lparen {}16\;@\;1\;@\;\lparen {}15\;@\;1\;@\;0\rparen {}\rparen {}\;">\;\lparen {}16\;@\;1\;@\;\lparen {}15\;@\;1\;@\;0\rparen {}\rparen {}\;</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\;1\rparen {}\rparen {}">\;1\rparen {}\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;16\;\lparen {}">\Pi \;16\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;17\;\lparen {}">\Pi \;17\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {Eq}\;">\mathsf {Eq}\;</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\;\lparen {}16\;@\;1\;@\;\lparen {}17\;@\;1\;@\;0\rparen {}\rparen {}\;">\;\lparen {}16\;@\;1\;@\;\lparen {}17\;@\;1\;@\;0\rparen {}\rparen {}\;</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\;1\rparen {}\rparen {}">\;1\rparen {}\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;17\;\lparen {}">\Pi \;17\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {El}\;18\rparen {}">\mathsf {El}\;18\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;18\;\lparen {}">\Pi \;18\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {Eq}\;">\mathsf {Eq}\;</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\;\lparen {}18\;@\;\lparen {}1\;@\;0\rparen {}\;@\;0\rparen {}\;">\;\lparen {}18\;@\;\lparen {}1\;@\;0\rparen {}\;@\;0\rparen {}\;</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\;\lparen {}1\;@\;0\rparen {}\rparen {}">\;\lparen {}1\;@\;0\rparen {}\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;19\;\lparen {}">\Pi \;19\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {Eq}\;">\mathsf {Eq}\;</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\;\lparen {}2\;@\;\lparen {}2\;@\;0\rparen {}\rparen {}\;">\;\lparen {}2\;@\;\lparen {}2\;@\;0\rparen {}\rparen {}\;</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\;\lparen {}2\;@\;0\rparen {}\rparen {}">\;\lparen {}2\;@\;0\rparen {}\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;20\;\lparen {}">\Pi \;20\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;21\;\lparen {}">\Pi \;21\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {Eq}\;">\mathsf {Eq}\;</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\;\lparen {}4\;@\;\lparen {}21\;@\;1\;@\;0\rparen {}\rparen {}\;">\;\lparen {}4\;@\;\lparen {}21\;@\;1\;@\;0\rparen {}\rparen {}\;</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\;\lparen {}21\;@\;\lparen {}4\;@\;1\rparen {}\;@\;\lparen {}4\;@\;0\rparen {}\rparen {}\rparen {}\rparen {}">\;\lparen {}21\;@\;\lparen {}4\;@\;1\rparen {}\;@\;\lparen {}4\;@\;0\rparen {}\rparen {}\rparen {}\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {Eq}\;">\mathsf {Eq}\;</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\;\lparen {}3\;@\;17\rparen {}\;">\;\lparen {}3\;@\;17\rparen {}\;</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\;17">\;17</span></li>
+</ul></p></div></section><section
+class="block hide-metadata"
+data-taxon="Definition"
+id="id-https-3a-2f-2fgenalg-2einfo-2fInterior-2ealg"><header><h1><span
+class="taxon">Definition. </span>Interior Algebras (<span
+class="katex-math"
+data-display="inline"
+data-tex="\mathfrak {Interior}{\operatorname -}\mathsf {Alg}">\mathfrak {Interior}{\operatorname -}\mathsf {Alg}</span>) <a
+class="slug"
+href="/Interior.alg">[Interior.alg]</a></h1><div
+class="metadata"><ul><li
+class="meta-item">May 23, 2026</li></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">A <strong><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathfrak {Interior}">\mathfrak {Interior}</span>-algebra</strong> consists of
+<ul><li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {A} \colon  \mathsf {Set}">\mathsf {A} \colon  \mathsf {Set}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {meet} \colon  \mathsf {A} \to  \mathsf {A} \to  \mathsf {A}">\mathsf {meet} \colon  \mathsf {A} \to  \mathsf {A} \to  \mathsf {A}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {join} \colon  \mathsf {A} \to  \mathsf {A} \to  \mathsf {A}">\mathsf {join} \colon  \mathsf {A} \to  \mathsf {A} \to  \mathsf {A}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {not} \colon  \mathsf {A} \to  \mathsf {A}">\mathsf {not} \colon  \mathsf {A} \to  \mathsf {A}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {top} \colon  \mathsf {A}">\mathsf {top} \colon  \mathsf {A}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {bot} \colon  \mathsf {A}">\mathsf {bot} \colon  \mathsf {A}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {meetAssoc} \colon  \{a \;b \;c \colon  \mathsf {A}\}">\mathsf {meetAssoc} \colon  \{a \;b \;c \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {meet}\;a\;\lparen {}\mathsf {meet}\;b\;c\rparen {}\;=\;\mathsf {meet}\;\lparen {}\mathsf {meet}\;a\;b\rparen {}\;c"> \to  \mathsf {meet}\;a\;\lparen {}\mathsf {meet}\;b\;c\rparen {}\;=\;\mathsf {meet}\;\lparen {}\mathsf {meet}\;a\;b\rparen {}\;c</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {meetComm} \colon  \{a \;b \colon  \mathsf {A}\}">\mathsf {meetComm} \colon  \{a \;b \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {meet}\;a\;b\;=\;\mathsf {meet}\;b\;a"> \to  \mathsf {meet}\;a\;b\;=\;\mathsf {meet}\;b\;a</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {meetIdent} \colon  \{a \colon  \mathsf {A}\}">\mathsf {meetIdent} \colon  \{a \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {meet}\;a\;\mathsf {top}\;=\;a"> \to  \mathsf {meet}\;a\;\mathsf {top}\;=\;a</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {meetCompl} \colon  \{a \colon  \mathsf {A}\}">\mathsf {meetCompl} \colon  \{a \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {meet}\;a\;\lparen {}\mathsf {not}\;a\rparen {}\;=\;\mathsf {bot}"> \to  \mathsf {meet}\;a\;\lparen {}\mathsf {not}\;a\rparen {}\;=\;\mathsf {bot}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {joinAssoc} \colon  \{a \;b \;c \colon  \mathsf {A}\}">\mathsf {joinAssoc} \colon  \{a \;b \;c \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {join}\;a\;\lparen {}\mathsf {join}\;b\;c\rparen {}\;=\;\mathsf {join}\;\lparen {}\mathsf {join}\;a\;b\rparen {}\;c"> \to  \mathsf {join}\;a\;\lparen {}\mathsf {join}\;b\;c\rparen {}\;=\;\mathsf {join}\;\lparen {}\mathsf {join}\;a\;b\rparen {}\;c</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {joinComm} \colon  \{a \;b \colon  \mathsf {A}\}">\mathsf {joinComm} \colon  \{a \;b \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {join}\;a\;b\;=\;\mathsf {join}\;b\;a"> \to  \mathsf {join}\;a\;b\;=\;\mathsf {join}\;b\;a</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {joinIdent} \colon  \{a \colon  \mathsf {A}\}">\mathsf {joinIdent} \colon  \{a \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {join}\;a\;\mathsf {bot}\;=\;a"> \to  \mathsf {join}\;a\;\mathsf {bot}\;=\;a</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {joinCompl} \colon  \{a \colon  \mathsf {A}\}">\mathsf {joinCompl} \colon  \{a \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {join}\;a\;\lparen {}\mathsf {not}\;a\rparen {}\;=\;\mathsf {top}"> \to  \mathsf {join}\;a\;\lparen {}\mathsf {not}\;a\rparen {}\;=\;\mathsf {top}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {distr}_1 \colon  \{a \;b \;c \colon  \mathsf {A}\}">\mathsf {distr}_1 \colon  \{a \;b \;c \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {meet}\;a\;\lparen {}\mathsf {join}\;b\;c\rparen {}\;=\;\mathsf {join}\;\lparen {}\mathsf {meet}\;a\;b\rparen {}\;\lparen {}\mathsf {meet}\;a\;c\rparen {}"> \to  \mathsf {meet}\;a\;\lparen {}\mathsf {join}\;b\;c\rparen {}\;=\;\mathsf {join}\;\lparen {}\mathsf {meet}\;a\;b\rparen {}\;\lparen {}\mathsf {meet}\;a\;c\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {distr}_2 \colon  \{a \;b \;c \colon  \mathsf {A}\}">\mathsf {distr}_2 \colon  \{a \;b \;c \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {join}\;a\;\lparen {}\mathsf {meet}\;b\;c\rparen {}\;=\;\mathsf {meet}\;\lparen {}\mathsf {join}\;a\;b\rparen {}\;\lparen {}\mathsf {join}\;a\;c\rparen {}"> \to  \mathsf {join}\;a\;\lparen {}\mathsf {meet}\;b\;c\rparen {}\;=\;\mathsf {meet}\;\lparen {}\mathsf {join}\;a\;b\rparen {}\;\lparen {}\mathsf {join}\;a\;c\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {absorb}_1 \colon  \{a \;b \colon  \mathsf {A}\}">\mathsf {absorb}_1 \colon  \{a \;b \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {meet}\;a\;\lparen {}\mathsf {join}\;a\;b\rparen {}\;=\;a"> \to  \mathsf {meet}\;a\;\lparen {}\mathsf {join}\;a\;b\rparen {}\;=\;a</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {absorb}_2 \colon  \{a \;b \colon  \mathsf {A}\}">\mathsf {absorb}_2 \colon  \{a \;b \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {join}\;a\;\lparen {}\mathsf {meet}\;a\;b\rparen {}\;=\;a"> \to  \mathsf {join}\;a\;\lparen {}\mathsf {meet}\;a\;b\rparen {}\;=\;a</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {inter} \colon  \mathsf {A} \to  \mathsf {A}">\mathsf {inter} \colon  \mathsf {A} \to  \mathsf {A}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {interSub} \colon  \{a \colon  \mathsf {A}\}">\mathsf {interSub} \colon  \{a \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {meet}\;\lparen {}\mathsf {inter}\;a\rparen {}\;a\;=\;\mathsf {inter}\;a"> \to  \mathsf {meet}\;\lparen {}\mathsf {inter}\;a\rparen {}\;a\;=\;\mathsf {inter}\;a</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {interIdem} \colon  \{a \colon  \mathsf {A}\}">\mathsf {interIdem} \colon  \{a \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {inter}\;\lparen {}\mathsf {inter}\;a\rparen {}\;=\;\mathsf {inter}\;a"> \to  \mathsf {inter}\;\lparen {}\mathsf {inter}\;a\rparen {}\;=\;\mathsf {inter}\;a</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {interMeet} \colon  \{a \;b \colon  \mathsf {A}\}">\mathsf {interMeet} \colon  \{a \;b \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {inter}\;\lparen {}\mathsf {meet}\;a\;b\rparen {}\;=\;\mathsf {meet}\;\lparen {}\mathsf {inter}\;a\rparen {}\;\lparen {}\mathsf {inter}\;b\rparen {}"> \to  \mathsf {inter}\;\lparen {}\mathsf {meet}\;a\;b\rparen {}\;=\;\mathsf {meet}\;\lparen {}\mathsf {inter}\;a\rparen {}\;\lparen {}\mathsf {inter}\;b\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {interTop} \colon  \mathsf {inter}\;\mathsf {top}\;=\;\mathsf {top}">\mathsf {interTop} \colon  \mathsf {inter}\;\mathsf {top}\;=\;\mathsf {top}</span></li></ul></p></div></section><section
+class="block hide-metadata"
+data-taxon="Definition"
+id="id-https-3a-2f-2fgenalg-2einfo-2fInterior-2ehom"><header><h1><span
+class="taxon">Definition. </span>Homomorphisms of Interior Algebras (<span
+class="katex-math"
+data-display="inline"
+data-tex="\mathfrak {Interior}{\operatorname -}\mathsf {Hom}">\mathfrak {Interior}{\operatorname -}\mathsf {Hom}</span>) <a
+class="slug"
+href="/Interior.hom">[Interior.hom]</a></h1><div
+class="metadata"><ul><li
+class="meta-item">May 23, 2026</li></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">A <strong>homomorphism</strong> of <span
+class="katex-math"
+data-display="inline"
+data-tex="\mathfrak {Interior}">\mathfrak {Interior}</span>-algebras (from <span
+class="katex-math"
+data-display="inline"
+data-tex="(\mathsf {A}_0, \mathsf {meet}_0, \mathsf {join}_0, \ldots )">(\mathsf {A}_0, \mathsf {meet}_0, \mathsf {join}_0, \ldots )</span> to <span
+class="katex-math"
+data-display="inline"
+data-tex="(\mathsf {A}_1, \mathsf {meet}_1, \mathsf {join}_1, \ldots )">(\mathsf {A}_1, \mathsf {meet}_1, \mathsf {join}_1, \ldots )</span>)
+consists of
+<ul><li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {A}{}^{\mathsf  M} \colon  \mathsf {A}_0 \to  \mathsf {A}_1">\mathsf {A}{}^{\mathsf  M} \colon  \mathsf {A}_0 \to  \mathsf {A}_1</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {meet}{}^{\mathsf  M} \colon  \{a \;b \colon  \mathsf {A}_0\}">\mathsf {meet}{}^{\mathsf  M} \colon  \{a \;b \colon  \mathsf {A}_0\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {A}{}^{\mathsf  M}\;\lparen {}\mathsf {meet}_0\;a\;b\rparen {}\;=\;\mathsf {meet}_1\;\lparen {}\mathsf {A}{}^{\mathsf  M}\;a\rparen {}\;\lparen {}\mathsf {A}{}^{\mathsf  M}\;b\rparen {}"> \to  \mathsf {A}{}^{\mathsf  M}\;\lparen {}\mathsf {meet}_0\;a\;b\rparen {}\;=\;\mathsf {meet}_1\;\lparen {}\mathsf {A}{}^{\mathsf  M}\;a\rparen {}\;\lparen {}\mathsf {A}{}^{\mathsf  M}\;b\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {join}{}^{\mathsf  M} \colon  \{a \;b \colon  \mathsf {A}_0\}">\mathsf {join}{}^{\mathsf  M} \colon  \{a \;b \colon  \mathsf {A}_0\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {A}{}^{\mathsf  M}\;\lparen {}\mathsf {join}_0\;a\;b\rparen {}\;=\;\mathsf {join}_1\;\lparen {}\mathsf {A}{}^{\mathsf  M}\;a\rparen {}\;\lparen {}\mathsf {A}{}^{\mathsf  M}\;b\rparen {}"> \to  \mathsf {A}{}^{\mathsf  M}\;\lparen {}\mathsf {join}_0\;a\;b\rparen {}\;=\;\mathsf {join}_1\;\lparen {}\mathsf {A}{}^{\mathsf  M}\;a\rparen {}\;\lparen {}\mathsf {A}{}^{\mathsf  M}\;b\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {not}{}^{\mathsf  M} \colon  \{a \colon  \mathsf {A}_0\}">\mathsf {not}{}^{\mathsf  M} \colon  \{a \colon  \mathsf {A}_0\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {A}{}^{\mathsf  M}\;\lparen {}\mathsf {not}_0\;a\rparen {}\;=\;\mathsf {not}_1\;\lparen {}\mathsf {A}{}^{\mathsf  M}\;a\rparen {}"> \to  \mathsf {A}{}^{\mathsf  M}\;\lparen {}\mathsf {not}_0\;a\rparen {}\;=\;\mathsf {not}_1\;\lparen {}\mathsf {A}{}^{\mathsf  M}\;a\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {top}{}^{\mathsf  M} \colon  \mathsf {A}{}^{\mathsf  M}\;\mathsf {top}_0\;=\;\mathsf {top}_1">\mathsf {top}{}^{\mathsf  M} \colon  \mathsf {A}{}^{\mathsf  M}\;\mathsf {top}_0\;=\;\mathsf {top}_1</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {bot}{}^{\mathsf  M} \colon  \mathsf {A}{}^{\mathsf  M}\;\mathsf {bot}_0\;=\;\mathsf {bot}_1">\mathsf {bot}{}^{\mathsf  M} \colon  \mathsf {A}{}^{\mathsf  M}\;\mathsf {bot}_0\;=\;\mathsf {bot}_1</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {inter}{}^{\mathsf  M} \colon  \{a \colon  \mathsf {A}_0\}">\mathsf {inter}{}^{\mathsf  M} \colon  \{a \colon  \mathsf {A}_0\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {A}{}^{\mathsf  M}\;\lparen {}\mathsf {inter}_0\;a\rparen {}\;=\;\mathsf {inter}_1\;\lparen {}\mathsf {A}{}^{\mathsf  M}\;a\rparen {}"> \to  \mathsf {A}{}^{\mathsf  M}\;\lparen {}\mathsf {inter}_0\;a\rparen {}\;=\;\mathsf {inter}_1\;\lparen {}\mathsf {A}{}^{\mathsf  M}\;a\rparen {}</span></li></ul></p></div></section><section
+class="block hide-metadata"
+data-taxon="Definition"
+id="id-https-3a-2f-2fgenalg-2einfo-2fInterior-2edalg"><header><h1><span
+class="taxon">Definition. </span>Displayed Interior Algebras (<span
+class="katex-math"
+data-display="inline"
+data-tex="\mathfrak {Interior}{\operatorname -}\mathsf {DAlg}">\mathfrak {Interior}{\operatorname -}\mathsf {DAlg}</span>) <a
+class="slug"
+href="/Interior.dalg">[Interior.dalg]</a></h1><div
+class="metadata"><ul><li
+class="meta-item">May 23, 2026</li></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">A <strong>displayed <span
+class="katex-math"
+data-display="inline"
+data-tex="\mathfrak {Interior}">\mathfrak {Interior}</span>-algebra</strong> 
+(over a <span
+class="katex-math"
+data-display="inline"
+data-tex="\mathfrak {Interior}">\mathfrak {Interior}</span>-algebra <span
+class="katex-math"
+data-display="inline"
+data-tex="(\mathsf {A}, \mathsf {meet}, \mathsf {join}, \ldots )">(\mathsf {A}, \mathsf {meet}, \mathsf {join}, \ldots )</span>)
+consists of
+<ul><li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {A}{}^{\mathsf  D} \colon  \mathsf {A} \to  \mathsf {Set}">\mathsf {A}{}^{\mathsf  D} \colon  \mathsf {A} \to  \mathsf {Set}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {meet}{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}">\mathsf {meet}{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\lparen {}a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\rparen {}">\lparen {}a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\rparen {}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{b \colon  \mathsf {A}\}">\{b \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\lparen {}b{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;b\rparen {}">\lparen {}b{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;b\rparen {}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {A}{}^{\mathsf  D}\;\lparen {}\mathsf {meet}\;a\;b\rparen {}"> \to  \mathsf {A}{}^{\mathsf  D}\;\lparen {}\mathsf {meet}\;a\;b\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {join}{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}">\mathsf {join}{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\lparen {}a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\rparen {}">\lparen {}a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\rparen {}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{b \colon  \mathsf {A}\}">\{b \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\lparen {}b{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;b\rparen {}">\lparen {}b{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;b\rparen {}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {A}{}^{\mathsf  D}\;\lparen {}\mathsf {join}\;a\;b\rparen {}"> \to  \mathsf {A}{}^{\mathsf  D}\;\lparen {}\mathsf {join}\;a\;b\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {not}{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}">\mathsf {not}{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\lparen {}a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\rparen {}">\lparen {}a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\rparen {}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {A}{}^{\mathsf  D}\;\lparen {}\mathsf {not}\;a\rparen {}"> \to  \mathsf {A}{}^{\mathsf  D}\;\lparen {}\mathsf {not}\;a\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {top}{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;\mathsf {top}">\mathsf {top}{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;\mathsf {top}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {bot}{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;\mathsf {bot}">\mathsf {bot}{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;\mathsf {bot}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {meetAssoc}{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}">\mathsf {meetAssoc}{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\}">\{a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{b \colon  \mathsf {A}\}">\{b \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{b{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;b\}">\{b{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;b\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{c \colon  \mathsf {A}\}">\{c \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{c{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;c\}">\{c{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;c\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {meet}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;\lparen {}\mathsf {meet}{}^{\mathsf  D}\;b{}^{\mathsf  D}\;c{}^{\mathsf  D}\rparen {}\;=\;\mathsf {meet}{}^{\mathsf  D}\;\lparen {}\mathsf {meet}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;b{}^{\mathsf  D}\rparen {}\;c{}^{\mathsf  D}"> \to  \mathsf {meet}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;\lparen {}\mathsf {meet}{}^{\mathsf  D}\;b{}^{\mathsf  D}\;c{}^{\mathsf  D}\rparen {}\;=\;\mathsf {meet}{}^{\mathsf  D}\;\lparen {}\mathsf {meet}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;b{}^{\mathsf  D}\rparen {}\;c{}^{\mathsf  D}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {meetComm}{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}">\mathsf {meetComm}{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\}">\{a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{b \colon  \mathsf {A}\}">\{b \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{b{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;b\}">\{b{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;b\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {meet}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;b{}^{\mathsf  D}\;=\;\mathsf {meet}{}^{\mathsf  D}\;b{}^{\mathsf  D}\;a{}^{\mathsf  D}"> \to  \mathsf {meet}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;b{}^{\mathsf  D}\;=\;\mathsf {meet}{}^{\mathsf  D}\;b{}^{\mathsf  D}\;a{}^{\mathsf  D}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {meetIdent}{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}">\mathsf {meetIdent}{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\}">\{a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {meet}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;\mathsf {top}{}^{\mathsf  D}\;=\;a{}^{\mathsf  D}"> \to  \mathsf {meet}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;\mathsf {top}{}^{\mathsf  D}\;=\;a{}^{\mathsf  D}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {meetCompl}{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}">\mathsf {meetCompl}{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\}">\{a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {meet}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;\lparen {}\mathsf {not}{}^{\mathsf  D}\;a{}^{\mathsf  D}\rparen {}\;=\;\mathsf {bot}{}^{\mathsf  D}"> \to  \mathsf {meet}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;\lparen {}\mathsf {not}{}^{\mathsf  D}\;a{}^{\mathsf  D}\rparen {}\;=\;\mathsf {bot}{}^{\mathsf  D}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {joinAssoc}{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}">\mathsf {joinAssoc}{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\}">\{a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{b \colon  \mathsf {A}\}">\{b \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{b{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;b\}">\{b{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;b\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{c \colon  \mathsf {A}\}">\{c \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{c{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;c\}">\{c{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;c\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {join}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;\lparen {}\mathsf {join}{}^{\mathsf  D}\;b{}^{\mathsf  D}\;c{}^{\mathsf  D}\rparen {}\;=\;\mathsf {join}{}^{\mathsf  D}\;\lparen {}\mathsf {join}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;b{}^{\mathsf  D}\rparen {}\;c{}^{\mathsf  D}"> \to  \mathsf {join}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;\lparen {}\mathsf {join}{}^{\mathsf  D}\;b{}^{\mathsf  D}\;c{}^{\mathsf  D}\rparen {}\;=\;\mathsf {join}{}^{\mathsf  D}\;\lparen {}\mathsf {join}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;b{}^{\mathsf  D}\rparen {}\;c{}^{\mathsf  D}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {joinComm}{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}">\mathsf {joinComm}{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\}">\{a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{b \colon  \mathsf {A}\}">\{b \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{b{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;b\}">\{b{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;b\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {join}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;b{}^{\mathsf  D}\;=\;\mathsf {join}{}^{\mathsf  D}\;b{}^{\mathsf  D}\;a{}^{\mathsf  D}"> \to  \mathsf {join}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;b{}^{\mathsf  D}\;=\;\mathsf {join}{}^{\mathsf  D}\;b{}^{\mathsf  D}\;a{}^{\mathsf  D}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {joinIdent}{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}">\mathsf {joinIdent}{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\}">\{a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {join}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;\mathsf {bot}{}^{\mathsf  D}\;=\;a{}^{\mathsf  D}"> \to  \mathsf {join}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;\mathsf {bot}{}^{\mathsf  D}\;=\;a{}^{\mathsf  D}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {joinCompl}{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}">\mathsf {joinCompl}{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\}">\{a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {join}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;\lparen {}\mathsf {not}{}^{\mathsf  D}\;a{}^{\mathsf  D}\rparen {}\;=\;\mathsf {top}{}^{\mathsf  D}"> \to  \mathsf {join}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;\lparen {}\mathsf {not}{}^{\mathsf  D}\;a{}^{\mathsf  D}\rparen {}\;=\;\mathsf {top}{}^{\mathsf  D}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {distr}_1{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}">\mathsf {distr}_1{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\}">\{a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{b \colon  \mathsf {A}\}">\{b \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{b{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;b\}">\{b{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;b\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{c \colon  \mathsf {A}\}">\{c \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{c{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;c\}">\{c{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;c\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {meet}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;\lparen {}\mathsf {join}{}^{\mathsf  D}\;b{}^{\mathsf  D}\;c{}^{\mathsf  D}\rparen {}\;=\;\mathsf {join}{}^{\mathsf  D}\;\lparen {}\mathsf {meet}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;b{}^{\mathsf  D}\rparen {}\;\lparen {}\mathsf {meet}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;c{}^{\mathsf  D}\rparen {}"> \to  \mathsf {meet}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;\lparen {}\mathsf {join}{}^{\mathsf  D}\;b{}^{\mathsf  D}\;c{}^{\mathsf  D}\rparen {}\;=\;\mathsf {join}{}^{\mathsf  D}\;\lparen {}\mathsf {meet}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;b{}^{\mathsf  D}\rparen {}\;\lparen {}\mathsf {meet}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;c{}^{\mathsf  D}\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {distr}_2{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}">\mathsf {distr}_2{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\}">\{a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{b \colon  \mathsf {A}\}">\{b \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{b{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;b\}">\{b{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;b\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{c \colon  \mathsf {A}\}">\{c \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{c{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;c\}">\{c{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;c\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {join}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;\lparen {}\mathsf {meet}{}^{\mathsf  D}\;b{}^{\mathsf  D}\;c{}^{\mathsf  D}\rparen {}\;=\;\mathsf {meet}{}^{\mathsf  D}\;\lparen {}\mathsf {join}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;b{}^{\mathsf  D}\rparen {}\;\lparen {}\mathsf {join}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;c{}^{\mathsf  D}\rparen {}"> \to  \mathsf {join}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;\lparen {}\mathsf {meet}{}^{\mathsf  D}\;b{}^{\mathsf  D}\;c{}^{\mathsf  D}\rparen {}\;=\;\mathsf {meet}{}^{\mathsf  D}\;\lparen {}\mathsf {join}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;b{}^{\mathsf  D}\rparen {}\;\lparen {}\mathsf {join}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;c{}^{\mathsf  D}\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {absorb}_1{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}">\mathsf {absorb}_1{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\}">\{a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{b \colon  \mathsf {A}\}">\{b \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{b{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;b\}">\{b{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;b\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {meet}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;\lparen {}\mathsf {join}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;b{}^{\mathsf  D}\rparen {}\;=\;a{}^{\mathsf  D}"> \to  \mathsf {meet}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;\lparen {}\mathsf {join}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;b{}^{\mathsf  D}\rparen {}\;=\;a{}^{\mathsf  D}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {absorb}_2{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}">\mathsf {absorb}_2{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\}">\{a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{b \colon  \mathsf {A}\}">\{b \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{b{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;b\}">\{b{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;b\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {join}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;\lparen {}\mathsf {meet}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;b{}^{\mathsf  D}\rparen {}\;=\;a{}^{\mathsf  D}"> \to  \mathsf {join}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;\lparen {}\mathsf {meet}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;b{}^{\mathsf  D}\rparen {}\;=\;a{}^{\mathsf  D}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {inter}{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}">\mathsf {inter}{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\lparen {}a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\rparen {}">\lparen {}a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\rparen {}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {A}{}^{\mathsf  D}\;\lparen {}\mathsf {inter}\;a\rparen {}"> \to  \mathsf {A}{}^{\mathsf  D}\;\lparen {}\mathsf {inter}\;a\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {interSub}{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}">\mathsf {interSub}{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\}">\{a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {meet}{}^{\mathsf  D}\;\lparen {}\mathsf {inter}{}^{\mathsf  D}\;a{}^{\mathsf  D}\rparen {}\;a{}^{\mathsf  D}\;=\;\mathsf {inter}{}^{\mathsf  D}\;a{}^{\mathsf  D}"> \to  \mathsf {meet}{}^{\mathsf  D}\;\lparen {}\mathsf {inter}{}^{\mathsf  D}\;a{}^{\mathsf  D}\rparen {}\;a{}^{\mathsf  D}\;=\;\mathsf {inter}{}^{\mathsf  D}\;a{}^{\mathsf  D}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {interIdem}{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}">\mathsf {interIdem}{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\}">\{a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {inter}{}^{\mathsf  D}\;\lparen {}\mathsf {inter}{}^{\mathsf  D}\;a{}^{\mathsf  D}\rparen {}\;=\;\mathsf {inter}{}^{\mathsf  D}\;a{}^{\mathsf  D}"> \to  \mathsf {inter}{}^{\mathsf  D}\;\lparen {}\mathsf {inter}{}^{\mathsf  D}\;a{}^{\mathsf  D}\rparen {}\;=\;\mathsf {inter}{}^{\mathsf  D}\;a{}^{\mathsf  D}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {interMeet}{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}">\mathsf {interMeet}{}^{\mathsf  D} \colon  \{a \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\}">\{a{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;a\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{b \colon  \mathsf {A}\}">\{b \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{b{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;b\}">\{b{}^{\mathsf  D} \colon  \mathsf {A}{}^{\mathsf  D}\;b\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {inter}{}^{\mathsf  D}\;\lparen {}\mathsf {meet}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;b{}^{\mathsf  D}\rparen {}\;=\;\mathsf {meet}{}^{\mathsf  D}\;\lparen {}\mathsf {inter}{}^{\mathsf  D}\;a{}^{\mathsf  D}\rparen {}\;\lparen {}\mathsf {inter}{}^{\mathsf  D}\;b{}^{\mathsf  D}\rparen {}"> \to  \mathsf {inter}{}^{\mathsf  D}\;\lparen {}\mathsf {meet}{}^{\mathsf  D}\;a{}^{\mathsf  D}\;b{}^{\mathsf  D}\rparen {}\;=\;\mathsf {meet}{}^{\mathsf  D}\;\lparen {}\mathsf {inter}{}^{\mathsf  D}\;a{}^{\mathsf  D}\rparen {}\;\lparen {}\mathsf {inter}{}^{\mathsf  D}\;b{}^{\mathsf  D}\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {interTop}{}^{\mathsf  D} \colon  \mathsf {inter}{}^{\mathsf  D}\;\mathsf {top}{}^{\mathsf  D}\;=\;\mathsf {top}{}^{\mathsf  D}">\mathsf {interTop}{}^{\mathsf  D} \colon  \mathsf {inter}{}^{\mathsf  D}\;\mathsf {top}{}^{\mathsf  D}\;=\;\mathsf {top}{}^{\mathsf  D}</span></li></ul></p></div></section><section
+class="block hide-metadata"
+data-taxon="Definition"
+id="id-https-3a-2f-2fgenalg-2einfo-2fInterior-2esect"><header><h1><span
+class="taxon">Definition. </span>Sections of Displayed Interior Algebras (<span
+class="katex-math"
+data-display="inline"
+data-tex="\mathfrak {Interior}{\operatorname -}\mathsf {Sect}">\mathfrak {Interior}{\operatorname -}\mathsf {Sect}</span>) <a
+class="slug"
+href="/Interior.sect">[Interior.sect]</a></h1><div
+class="metadata"><ul><li
+class="meta-item">May 23, 2026</li></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">A <strong>section</strong> of a displayed <span
+class="katex-math"
+data-display="inline"
+data-tex="\mathfrak {Interior}">\mathfrak {Interior}</span>-algebra <span
+class="katex-math"
+data-display="inline"
+data-tex="(\mathsf {A}{}^{\mathsf  D}, \mathsf {meet}{}^{\mathsf  D}, \mathsf {join}{}^{\mathsf  D}, \ldots )">(\mathsf {A}{}^{\mathsf  D}, \mathsf {meet}{}^{\mathsf  D}, \mathsf {join}{}^{\mathsf  D}, \ldots )</span> (over a <span
+class="katex-math"
+data-display="inline"
+data-tex="\mathfrak {Interior}">\mathfrak {Interior}</span>-algebra <span
+class="katex-math"
+data-display="inline"
+data-tex="(\mathsf {A}, \mathsf {meet}, \mathsf {join}, \ldots )">(\mathsf {A}, \mathsf {meet}, \mathsf {join}, \ldots )</span>)
+consists of
+<ul><li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {A}{}^{\mathsf  S} \colon  \lparen {}a \colon  \mathsf {A}\rparen {}">\mathsf {A}{}^{\mathsf  S} \colon  \lparen {}a \colon  \mathsf {A}\rparen {}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {A}{}^{\mathsf  D}\;a"> \to  \mathsf {A}{}^{\mathsf  D}\;a</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {meet}{}^{\mathsf  S} \colon  \{a \;b \colon  \mathsf {A}\}">\mathsf {meet}{}^{\mathsf  S} \colon  \{a \;b \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {A}{}^{\mathsf  S}\;\lparen {}\mathsf {meet}\;a\;b\rparen {}\;=\;\mathsf {meet}{}^{\mathsf  D}\;\lparen {}\mathsf {A}{}^{\mathsf  S}\;a\rparen {}\;\lparen {}\mathsf {A}{}^{\mathsf  S}\;b\rparen {}"> \to  \mathsf {A}{}^{\mathsf  S}\;\lparen {}\mathsf {meet}\;a\;b\rparen {}\;=\;\mathsf {meet}{}^{\mathsf  D}\;\lparen {}\mathsf {A}{}^{\mathsf  S}\;a\rparen {}\;\lparen {}\mathsf {A}{}^{\mathsf  S}\;b\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {join}{}^{\mathsf  S} \colon  \{a \;b \colon  \mathsf {A}\}">\mathsf {join}{}^{\mathsf  S} \colon  \{a \;b \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {A}{}^{\mathsf  S}\;\lparen {}\mathsf {join}\;a\;b\rparen {}\;=\;\mathsf {join}{}^{\mathsf  D}\;\lparen {}\mathsf {A}{}^{\mathsf  S}\;a\rparen {}\;\lparen {}\mathsf {A}{}^{\mathsf  S}\;b\rparen {}"> \to  \mathsf {A}{}^{\mathsf  S}\;\lparen {}\mathsf {join}\;a\;b\rparen {}\;=\;\mathsf {join}{}^{\mathsf  D}\;\lparen {}\mathsf {A}{}^{\mathsf  S}\;a\rparen {}\;\lparen {}\mathsf {A}{}^{\mathsf  S}\;b\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {not}{}^{\mathsf  S} \colon  \{a \colon  \mathsf {A}\}">\mathsf {not}{}^{\mathsf  S} \colon  \{a \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {A}{}^{\mathsf  S}\;\lparen {}\mathsf {not}\;a\rparen {}\;=\;\mathsf {not}{}^{\mathsf  D}\;\lparen {}\mathsf {A}{}^{\mathsf  S}\;a\rparen {}"> \to  \mathsf {A}{}^{\mathsf  S}\;\lparen {}\mathsf {not}\;a\rparen {}\;=\;\mathsf {not}{}^{\mathsf  D}\;\lparen {}\mathsf {A}{}^{\mathsf  S}\;a\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {top}{}^{\mathsf  S} \colon  \mathsf {A}{}^{\mathsf  S}\;\mathsf {top}\;=\;\mathsf {top}{}^{\mathsf  D}">\mathsf {top}{}^{\mathsf  S} \colon  \mathsf {A}{}^{\mathsf  S}\;\mathsf {top}\;=\;\mathsf {top}{}^{\mathsf  D}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {bot}{}^{\mathsf  S} \colon  \mathsf {A}{}^{\mathsf  S}\;\mathsf {bot}\;=\;\mathsf {bot}{}^{\mathsf  D}">\mathsf {bot}{}^{\mathsf  S} \colon  \mathsf {A}{}^{\mathsf  S}\;\mathsf {bot}\;=\;\mathsf {bot}{}^{\mathsf  D}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {inter}{}^{\mathsf  S} \colon  \{a \colon  \mathsf {A}\}">\mathsf {inter}{}^{\mathsf  S} \colon  \{a \colon  \mathsf {A}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {A}{}^{\mathsf  S}\;\lparen {}\mathsf {inter}\;a\rparen {}\;=\;\mathsf {inter}{}^{\mathsf  D}\;\lparen {}\mathsf {A}{}^{\mathsf  S}\;a\rparen {}"> \to  \mathsf {A}{}^{\mathsf  S}\;\lparen {}\mathsf {inter}\;a\rparen {}\;=\;\mathsf {inter}{}^{\mathsf  D}\;\lparen {}\mathsf {A}{}^{\mathsf  S}\;a\rparen {}</span></li></ul></p></div></section></div></section></div></section></footer></article></main></div></body></html>

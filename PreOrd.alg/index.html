@@ -1,6 +1,490 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta http-equiv="refresh" content="0;url=/PreOrd.alg/index.xml" />
-  </head>
-</html>
+<html
+lang="en"><head><meta
+charset="utf-8"><meta
+property="og:title"
+content="Preorders (\mathfrak {PreOrd}{\operatorname -}\mathsf {Alg})"><meta
+property="og:description"
+content="A \mathfrak {PreOrd}-algebra consists of \mathsf {X} \colon \mathsf {Set} \mathsf {leq} \colon \mathsf {X} \to \mathsf {X} \to \mathsf {Set} \mathsf {leq}\eta…"><meta
+property="og:image"
+content="https://genalg.info/og-image.png"><meta
+property="og:image:width"
+content="1200"><meta
+property="og:image:height"
+content="630"><meta
+property="og:type"
+content="article"><meta
+name="viewport"
+content="width=device-width, initial-scale=1.0"><meta
+name="description"
+content="A \mathfrak {PreOrd}-algebra consists of \mathsf {X} \colon \mathsf {Set} \mathsf {leq} \colon \mathsf {X} \to \mathsf {X} \to \mathsf {Set} \mathsf {leq}\eta…"><link
+rel="icon"
+sizes="any"
+href="/favicon.ico"><link
+rel="icon"
+type="image/png"
+sizes="32x32"
+href="/favicon-32x32.png"><link
+rel="icon"
+type="image/png"
+sizes="16x16"
+href="/favicon-16x16.png"><link
+rel="apple-touch-icon"
+href="/apple-touch-icon.png"><link
+rel="preload"
+as="font"
+type="font/woff2"
+crossorigin="anonymous"
+href="/fonts/inria-sans-v14-latin_latin-ext-regular.woff2"><link
+rel="preload"
+as="font"
+type="font/woff2"
+crossorigin="anonymous"
+href="/fonts/inria-sans-v14-latin_latin-ext-300.woff2"><link
+rel="preload"
+as="font"
+type="font/woff2"
+crossorigin="anonymous"
+href="/fonts/inria-sans-v14-latin_latin-ext-700.woff2"><script
+type="module">window.manifestHref = '/forest.json';</script><link
+rel="stylesheet"
+href="/style.css"><link
+rel="stylesheet"
+href="/katex.min.css"><script
+src="/katex.min.js"
+defer></script><script
+type="module"
+src="/min.js"></script><title>Preorders (\mathfrak {PreOrd}{\operatorname -}\mathsf {Alg})</title></head><body><div
+id="main-wrapper"><header
+class="header"><nav
+id="home-link"
+class="nav"><div
+class="logo"><a
+href="/index"
+title="home"
+data-hx-target="#main-wrapper"
+data-hx-swap="morph:innerHTML show:window:top">« Home</a></div></nav></header><main
+id="grid-wrapper"><article><section
+class="block"><header><h1><span
+class="taxon">Definition. </span>Preorders (<span
+class="katex-math"
+data-display="inline"
+data-tex="\mathfrak {PreOrd}{\operatorname -}\mathsf {Alg}">\mathfrak {PreOrd}{\operatorname -}\mathsf {Alg}</span>) <a
+class="slug"
+href="/PreOrd.alg">[PreOrd.alg]</a></h1><div
+class="metadata"><ul><li
+class="meta-item">May 23, 2026</li></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">A <strong><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathfrak {PreOrd}">\mathfrak {PreOrd}</span>-algebra</strong> consists of
+<ul><li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {X} \colon  \mathsf {Set}">\mathsf {X} \colon  \mathsf {Set}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {leq} \colon  \mathsf {X} \to  \mathsf {X} \to  \mathsf {Set}">\mathsf {leq} \colon  \mathsf {X} \to  \mathsf {X} \to  \mathsf {Set}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {leq}\eta  \colon  \lparen {}x \;x' \colon  \mathsf {X}\rparen {}">\mathsf {leq}\eta  \colon  \lparen {}x \;x' \colon  \mathsf {X}\rparen {}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\lparen {}p \;q \colon  \mathsf {leq}\;x\;x'\rparen {}">\lparen {}p \;q \colon  \mathsf {leq}\;x\;x'\rparen {}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  p\;=\;q"> \to  p\;=\;q</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {rfl} \colon  \lparen {}x \colon  \mathsf {X}\rparen {}">\mathsf {rfl} \colon  \lparen {}x \colon  \mathsf {X}\rparen {}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {leq}\;x\;x"> \to  \mathsf {leq}\;x\;x</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {trns} \colon  \lparen {}x \;y \;z \colon  \mathsf {X}\rparen {}">\mathsf {trns} \colon  \lparen {}x \;y \;z \colon  \mathsf {X}\rparen {}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {leq}\;x\;y \to  \mathsf {leq}\;y\;z \to  \mathsf {leq}\;x\;z"> \to  \mathsf {leq}\;x\;y \to  \mathsf {leq}\;y\;z \to  \mathsf {leq}\;x\;z</span></li></ul></p></div></section><footer><section
+class="block"><header><h1><span
+class="taxon"></span>Context </h1><div
+class="metadata"><ul></ul></div></header><div
+class="mainmatter"><section
+class="block"
+data-taxon="GAT"
+id="id-https-3a-2f-2fgenalg-2einfo-2fPreOrd-2f"><header><h1><span
+class="taxon">GAT. </span>Preorders (<span
+class="katex-math"
+data-display="inline"
+data-tex="\mathfrak {PreOrd}">\mathfrak {PreOrd}</span>) <a
+class="slug"
+href="/PreOrd">[PreOrd]</a></h1><div
+class="metadata"><ul><li
+class="meta-item">May 23, 2026</li></ul></div></header><div
+class="mainmatter collapsed"><section
+class="block hide-metadata"
+data-taxon="Definition"
+id="id-https-3a-2f-2fgenalg-2einfo-2fPreOrd-2esig"><header><h1><span
+class="taxon">Definition. </span>GAT signature: Preorders (<span
+class="katex-math"
+data-display="inline"
+data-tex="\mathfrak {PreOrd}">\mathfrak {PreOrd}</span>) <a
+class="slug"
+href="/PreOrd.sig">[PreOrd.sig]</a></h1><div
+class="metadata"><ul><li
+class="meta-item">May 23, 2026</li></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">The GAT <span
+class="katex-math"
+data-display="inline"
+data-tex="\mathfrak {PreOrd}">\mathfrak {PreOrd}</span> is given by the signature
+<ul
+style="list-style-type:'▷  ';list-style-position: inside;">
+<li
+style="list-style-type:'◇';list-style-position: outside;"></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {U}">\mathsf {U}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;0\;\lparen {}">\Pi \;0\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;1\;\mathsf {U}\rparen {}">\Pi \;1\;\mathsf {U}\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;1\;\lparen {}">\Pi \;1\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;2\;\lparen {}">\Pi \;2\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;\lparen {}2\;@\;1\;@\;0\rparen {}\;\lparen {}">\Pi \;\lparen {}2\;@\;1\;@\;0\rparen {}\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;\lparen {}3\;@\;2\;@\;1\rparen {}\;\lparen {}">\Pi \;\lparen {}3\;@\;2\;@\;1\rparen {}\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {Eq}\;">\mathsf {Eq}\;</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\;1\;">\;1\;</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\;0\rparen {}\rparen {}\rparen {}\rparen {}">\;0\rparen {}\rparen {}\rparen {}\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;2\;\lparen {}">\Pi \;2\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {El}\;\lparen {}2\;@\;0\;@\;0\rparen {}\rparen {}">\mathsf {El}\;\lparen {}2\;@\;0\;@\;0\rparen {}\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;3\;\lparen {}">\Pi \;3\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;4\;\lparen {}">\Pi \;4\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;5\;\lparen {}">\Pi \;5\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;\lparen {}5\;@\;2\;@\;1\rparen {}\;\lparen {}">\Pi \;\lparen {}5\;@\;2\;@\;1\rparen {}\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\Pi \;\lparen {}6\;@\;2\;@\;1\rparen {}\;\lparen {}">\Pi \;\lparen {}6\;@\;2\;@\;1\rparen {}\;\lparen {}</span><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {El}\;\lparen {}7\;@\;4\;@\;2\rparen {}\rparen {}\rparen {}\rparen {}\rparen {}\rparen {}">\mathsf {El}\;\lparen {}7\;@\;4\;@\;2\rparen {}\rparen {}\rparen {}\rparen {}\rparen {}\rparen {}</span></li>
+</ul></p></div></section><section
+class="block hide-metadata"
+data-taxon="Definition"
+id="id-https-3a-2f-2fgenalg-2einfo-2fPreOrd-2ealg"><header><h1><span
+class="taxon">Definition. </span>Preorders (<span
+class="katex-math"
+data-display="inline"
+data-tex="\mathfrak {PreOrd}{\operatorname -}\mathsf {Alg}">\mathfrak {PreOrd}{\operatorname -}\mathsf {Alg}</span>) <a
+class="slug"
+href="/PreOrd.alg">[PreOrd.alg]</a></h1><div
+class="metadata"><ul><li
+class="meta-item">May 23, 2026</li></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">A <strong><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathfrak {PreOrd}">\mathfrak {PreOrd}</span>-algebra</strong> consists of
+<ul><li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {X} \colon  \mathsf {Set}">\mathsf {X} \colon  \mathsf {Set}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {leq} \colon  \mathsf {X} \to  \mathsf {X} \to  \mathsf {Set}">\mathsf {leq} \colon  \mathsf {X} \to  \mathsf {X} \to  \mathsf {Set}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {leq}\eta  \colon  \lparen {}x \;x' \colon  \mathsf {X}\rparen {}">\mathsf {leq}\eta  \colon  \lparen {}x \;x' \colon  \mathsf {X}\rparen {}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\lparen {}p \;q \colon  \mathsf {leq}\;x\;x'\rparen {}">\lparen {}p \;q \colon  \mathsf {leq}\;x\;x'\rparen {}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  p\;=\;q"> \to  p\;=\;q</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {rfl} \colon  \lparen {}x \colon  \mathsf {X}\rparen {}">\mathsf {rfl} \colon  \lparen {}x \colon  \mathsf {X}\rparen {}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {leq}\;x\;x"> \to  \mathsf {leq}\;x\;x</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {trns} \colon  \lparen {}x \;y \;z \colon  \mathsf {X}\rparen {}">\mathsf {trns} \colon  \lparen {}x \;y \;z \colon  \mathsf {X}\rparen {}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {leq}\;x\;y \to  \mathsf {leq}\;y\;z \to  \mathsf {leq}\;x\;z"> \to  \mathsf {leq}\;x\;y \to  \mathsf {leq}\;y\;z \to  \mathsf {leq}\;x\;z</span></li></ul></p></div></section><section
+class="block hide-metadata"
+data-taxon="Definition"
+id="id-https-3a-2f-2fgenalg-2einfo-2fPreOrd-2ehom"><header><h1><span
+class="taxon">Definition. </span>Monotone maps (Homomorphisms of Preorders;<span
+class="katex-math"
+data-display="inline"
+data-tex="\mathfrak {PreOrd}{\operatorname -}\mathsf {Hom}">\mathfrak {PreOrd}{\operatorname -}\mathsf {Hom}</span>) <a
+class="slug"
+href="/PreOrd.hom">[PreOrd.hom]</a></h1><div
+class="metadata"><ul><li
+class="meta-item">May 23, 2026</li></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">A <strong>homomorphism</strong> of <span
+class="katex-math"
+data-display="inline"
+data-tex="\mathfrak {PreOrd}">\mathfrak {PreOrd}</span>-algebras (from <span
+class="katex-math"
+data-display="inline"
+data-tex="(\mathsf {X}_0, \mathsf {leq}_0, \mathsf {leq}\eta _0, \ldots )">(\mathsf {X}_0, \mathsf {leq}_0, \mathsf {leq}\eta _0, \ldots )</span> to <span
+class="katex-math"
+data-display="inline"
+data-tex="(\mathsf {X}_1, \mathsf {leq}_1, \mathsf {leq}\eta _1, \ldots )">(\mathsf {X}_1, \mathsf {leq}_1, \mathsf {leq}\eta _1, \ldots )</span>)
+consists of
+<ul><li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {X}{}^{\mathsf  M} \colon  \mathsf {X}_0 \to  \mathsf {X}_1">\mathsf {X}{}^{\mathsf  M} \colon  \mathsf {X}_0 \to  \mathsf {X}_1</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {leq}{}^{\mathsf  M} \colon  \{x \;y \colon  \mathsf {X}_0\}">\mathsf {leq}{}^{\mathsf  M} \colon  \{x \;y \colon  \mathsf {X}_0\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {leq}_0\;x\;y \to  \mathsf {leq}_1\;\lparen {}\mathsf {X}{}^{\mathsf  M}\;x\rparen {}\;\lparen {}\mathsf {X}{}^{\mathsf  M}\;y\rparen {}"> \to  \mathsf {leq}_0\;x\;y \to  \mathsf {leq}_1\;\lparen {}\mathsf {X}{}^{\mathsf  M}\;x\rparen {}\;\lparen {}\mathsf {X}{}^{\mathsf  M}\;y\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {rfl}{}^{\mathsf  M} \colon  \{x \colon  \mathsf {X}_0\}">\mathsf {rfl}{}^{\mathsf  M} \colon  \{x \colon  \mathsf {X}_0\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {leq}{}^{\mathsf  M}\;\lparen {}\mathsf {rfl}_0\;x\rparen {}\;=\;\mathsf {rfl}_1\;\lparen {}\mathsf {X}{}^{\mathsf  M}\;x\rparen {}"> \to  \mathsf {leq}{}^{\mathsf  M}\;\lparen {}\mathsf {rfl}_0\;x\rparen {}\;=\;\mathsf {rfl}_1\;\lparen {}\mathsf {X}{}^{\mathsf  M}\;x\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {trns}{}^{\mathsf  M} \colon  \{x \;y \;z \colon  \mathsf {X}_0\}">\mathsf {trns}{}^{\mathsf  M} \colon  \{x \;y \;z \colon  \mathsf {X}_0\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{p \colon  \mathsf {leq}_0\;x\;y\}">\{p \colon  \mathsf {leq}_0\;x\;y\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{q \colon  \mathsf {leq}_0\;y\;z\}">\{q \colon  \mathsf {leq}_0\;y\;z\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {leq}{}^{\mathsf  M}\;\lparen {}\mathsf {trns}_0\;x\;y\;z\;p\;q\rparen {}\;=\;\mathsf {trns}_1\;\lparen {}\mathsf {X}{}^{\mathsf  M}\;x\rparen {}\;\lparen {}\mathsf {X}{}^{\mathsf  M}\;y\rparen {}\;\lparen {}\mathsf {X}{}^{\mathsf  M}\;z\rparen {}\;\lparen {}\mathsf {leq}{}^{\mathsf  M}\;p\rparen {}\;\lparen {}\mathsf {leq}{}^{\mathsf  M}\;q\rparen {}"> \to  \mathsf {leq}{}^{\mathsf  M}\;\lparen {}\mathsf {trns}_0\;x\;y\;z\;p\;q\rparen {}\;=\;\mathsf {trns}_1\;\lparen {}\mathsf {X}{}^{\mathsf  M}\;x\rparen {}\;\lparen {}\mathsf {X}{}^{\mathsf  M}\;y\rparen {}\;\lparen {}\mathsf {X}{}^{\mathsf  M}\;z\rparen {}\;\lparen {}\mathsf {leq}{}^{\mathsf  M}\;p\rparen {}\;\lparen {}\mathsf {leq}{}^{\mathsf  M}\;q\rparen {}</span></li></ul></p></div></section><section
+class="block hide-metadata"
+data-taxon="Definition"
+id="id-https-3a-2f-2fgenalg-2einfo-2fPreOrd-2edalg"><header><h1><span
+class="taxon">Definition. </span>Displayed Preorders (<span
+class="katex-math"
+data-display="inline"
+data-tex="\mathfrak {PreOrd}{\operatorname -}\mathsf {DAlg}">\mathfrak {PreOrd}{\operatorname -}\mathsf {DAlg}</span>) <a
+class="slug"
+href="/PreOrd.dalg">[PreOrd.dalg]</a></h1><div
+class="metadata"><ul><li
+class="meta-item">May 23, 2026</li></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">A <strong>displayed <span
+class="katex-math"
+data-display="inline"
+data-tex="\mathfrak {PreOrd}">\mathfrak {PreOrd}</span>-algebra</strong> 
+(over a <span
+class="katex-math"
+data-display="inline"
+data-tex="\mathfrak {PreOrd}">\mathfrak {PreOrd}</span>-algebra <span
+class="katex-math"
+data-display="inline"
+data-tex="(\mathsf {X}, \mathsf {leq}, \mathsf {leq}\eta , \ldots )">(\mathsf {X}, \mathsf {leq}, \mathsf {leq}\eta , \ldots )</span>)
+consists of
+<ul><li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {X}{}^{\mathsf  D} \colon  \mathsf {X} \to  \mathsf {Set}">\mathsf {X}{}^{\mathsf  D} \colon  \mathsf {X} \to  \mathsf {Set}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {leq}{}^{\mathsf  D} \colon  \{x \colon  \mathsf {X}\}">\mathsf {leq}{}^{\mathsf  D} \colon  \{x \colon  \mathsf {X}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\lparen {}x{}^{\mathsf  D} \colon  \mathsf {X}{}^{\mathsf  D}\;x\rparen {}">\lparen {}x{}^{\mathsf  D} \colon  \mathsf {X}{}^{\mathsf  D}\;x\rparen {}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{y \colon  \mathsf {X}\}">\{y \colon  \mathsf {X}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\lparen {}y{}^{\mathsf  D} \colon  \mathsf {X}{}^{\mathsf  D}\;y\rparen {}">\lparen {}y{}^{\mathsf  D} \colon  \mathsf {X}{}^{\mathsf  D}\;y\rparen {}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {leq}\;x\;y \to  \mathsf {Set}"> \to  \mathsf {leq}\;x\;y \to  \mathsf {Set}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {leq}\eta {}^{\mathsf  D} \colon  \{x \colon  \mathsf {X}\}">\mathsf {leq}\eta {}^{\mathsf  D} \colon  \{x \colon  \mathsf {X}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\lparen {}x{}^{\mathsf  D} \colon  \mathsf {X}{}^{\mathsf  D}\;x\rparen {}">\lparen {}x{}^{\mathsf  D} \colon  \mathsf {X}{}^{\mathsf  D}\;x\rparen {}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{x' \colon  \mathsf {X}\}">\{x' \colon  \mathsf {X}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\lparen {}x'{}^{\mathsf  D} \colon  \mathsf {X}{}^{\mathsf  D}\;x'\rparen {}">\lparen {}x'{}^{\mathsf  D} \colon  \mathsf {X}{}^{\mathsf  D}\;x'\rparen {}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{p \colon  \mathsf {leq}\;x\;x'\}">\{p \colon  \mathsf {leq}\;x\;x'\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\lparen {}p{}^{\mathsf  D} \colon  \mathsf {leq}{}^{\mathsf  D}\;x{}^{\mathsf  D}\;x'{}^{\mathsf  D}\;p\rparen {}">\lparen {}p{}^{\mathsf  D} \colon  \mathsf {leq}{}^{\mathsf  D}\;x{}^{\mathsf  D}\;x'{}^{\mathsf  D}\;p\rparen {}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{q \colon  \mathsf {leq}\;x\;x'\}">\{q \colon  \mathsf {leq}\;x\;x'\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\lparen {}q{}^{\mathsf  D} \colon  \mathsf {leq}{}^{\mathsf  D}\;x{}^{\mathsf  D}\;x'{}^{\mathsf  D}\;q\rparen {}">\lparen {}q{}^{\mathsf  D} \colon  \mathsf {leq}{}^{\mathsf  D}\;x{}^{\mathsf  D}\;x'{}^{\mathsf  D}\;q\rparen {}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  p{}^{\mathsf  D}\;=\;q{}^{\mathsf  D}"> \to  p{}^{\mathsf  D}\;=\;q{}^{\mathsf  D}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {rfl}{}^{\mathsf  D} \colon  \{x \colon  \mathsf {X}\}">\mathsf {rfl}{}^{\mathsf  D} \colon  \{x \colon  \mathsf {X}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\lparen {}x{}^{\mathsf  D} \colon  \mathsf {X}{}^{\mathsf  D}\;x\rparen {}">\lparen {}x{}^{\mathsf  D} \colon  \mathsf {X}{}^{\mathsf  D}\;x\rparen {}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {leq}{}^{\mathsf  D}\;x{}^{\mathsf  D}\;x{}^{\mathsf  D}\;\lparen {}\mathsf {rfl}\;x\rparen {}"> \to  \mathsf {leq}{}^{\mathsf  D}\;x{}^{\mathsf  D}\;x{}^{\mathsf  D}\;\lparen {}\mathsf {rfl}\;x\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {trns}{}^{\mathsf  D} \colon  \{x \colon  \mathsf {X}\}">\mathsf {trns}{}^{\mathsf  D} \colon  \{x \colon  \mathsf {X}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\lparen {}x{}^{\mathsf  D} \colon  \mathsf {X}{}^{\mathsf  D}\;x\rparen {}">\lparen {}x{}^{\mathsf  D} \colon  \mathsf {X}{}^{\mathsf  D}\;x\rparen {}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{y \colon  \mathsf {X}\}">\{y \colon  \mathsf {X}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\lparen {}y{}^{\mathsf  D} \colon  \mathsf {X}{}^{\mathsf  D}\;y\rparen {}">\lparen {}y{}^{\mathsf  D} \colon  \mathsf {X}{}^{\mathsf  D}\;y\rparen {}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{z \colon  \mathsf {X}\}">\{z \colon  \mathsf {X}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\lparen {}z{}^{\mathsf  D} \colon  \mathsf {X}{}^{\mathsf  D}\;z\rparen {}">\lparen {}z{}^{\mathsf  D} \colon  \mathsf {X}{}^{\mathsf  D}\;z\rparen {}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{p \colon  \mathsf {leq}\;x\;y\}">\{p \colon  \mathsf {leq}\;x\;y\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\lparen {}p{}^{\mathsf  D} \colon  \mathsf {leq}{}^{\mathsf  D}\;x{}^{\mathsf  D}\;y{}^{\mathsf  D}\;p\rparen {}">\lparen {}p{}^{\mathsf  D} \colon  \mathsf {leq}{}^{\mathsf  D}\;x{}^{\mathsf  D}\;y{}^{\mathsf  D}\;p\rparen {}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{q \colon  \mathsf {leq}\;y\;z\}">\{q \colon  \mathsf {leq}\;y\;z\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\lparen {}q{}^{\mathsf  D} \colon  \mathsf {leq}{}^{\mathsf  D}\;y{}^{\mathsf  D}\;z{}^{\mathsf  D}\;q\rparen {}">\lparen {}q{}^{\mathsf  D} \colon  \mathsf {leq}{}^{\mathsf  D}\;y{}^{\mathsf  D}\;z{}^{\mathsf  D}\;q\rparen {}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {leq}{}^{\mathsf  D}\;x{}^{\mathsf  D}\;z{}^{\mathsf  D}\;\lparen {}\mathsf {trns}\;x\;y\;z\;p\;q\rparen {}"> \to  \mathsf {leq}{}^{\mathsf  D}\;x{}^{\mathsf  D}\;z{}^{\mathsf  D}\;\lparen {}\mathsf {trns}\;x\;y\;z\;p\;q\rparen {}</span></li></ul></p></div></section><section
+class="block hide-metadata"
+data-taxon="Definition"
+id="id-https-3a-2f-2fgenalg-2einfo-2fPreOrd-2esect"><header><h1><span
+class="taxon">Definition. </span>Sections of Displayed Preorders (<span
+class="katex-math"
+data-display="inline"
+data-tex="\mathfrak {PreOrd}{\operatorname -}\mathsf {Sect}">\mathfrak {PreOrd}{\operatorname -}\mathsf {Sect}</span>) <a
+class="slug"
+href="/PreOrd.sect">[PreOrd.sect]</a></h1><div
+class="metadata"><ul><li
+class="meta-item">May 23, 2026</li></ul></div></header><div
+class="mainmatter"><p
+xmlns:html="http://www.w3.org/1999/xhtml">A <strong>section</strong> of a displayed <span
+class="katex-math"
+data-display="inline"
+data-tex="\mathfrak {PreOrd}">\mathfrak {PreOrd}</span>-algebra <span
+class="katex-math"
+data-display="inline"
+data-tex="(\mathsf {X}{}^{\mathsf  D}, \mathsf {leq}{}^{\mathsf  D}, \mathsf {leq}\eta {}^{\mathsf  D}, \ldots )">(\mathsf {X}{}^{\mathsf  D}, \mathsf {leq}{}^{\mathsf  D}, \mathsf {leq}\eta {}^{\mathsf  D}, \ldots )</span> (over a <span
+class="katex-math"
+data-display="inline"
+data-tex="\mathfrak {PreOrd}">\mathfrak {PreOrd}</span>-algebra <span
+class="katex-math"
+data-display="inline"
+data-tex="(\mathsf {X}, \mathsf {leq}, \mathsf {leq}\eta , \ldots )">(\mathsf {X}, \mathsf {leq}, \mathsf {leq}\eta , \ldots )</span>)
+consists of
+<ul><li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {X}{}^{\mathsf  S} \colon  \lparen {}x \colon  \mathsf {X}\rparen {}">\mathsf {X}{}^{\mathsf  S} \colon  \lparen {}x \colon  \mathsf {X}\rparen {}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {X}{}^{\mathsf  D}\;x"> \to  \mathsf {X}{}^{\mathsf  D}\;x</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {leq}{}^{\mathsf  S} \colon  \{x \;y \colon  \mathsf {X}\}">\mathsf {leq}{}^{\mathsf  S} \colon  \{x \;y \colon  \mathsf {X}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\lparen {}p \colon  \mathsf {leq}\;x\;y\rparen {}">\lparen {}p \colon  \mathsf {leq}\;x\;y\rparen {}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {leq}{}^{\mathsf  D}\;\lparen {}\mathsf {X}{}^{\mathsf  S}\;x\rparen {}\;\lparen {}\mathsf {X}{}^{\mathsf  S}\;y\rparen {}\;p"> \to  \mathsf {leq}{}^{\mathsf  D}\;\lparen {}\mathsf {X}{}^{\mathsf  S}\;x\rparen {}\;\lparen {}\mathsf {X}{}^{\mathsf  S}\;y\rparen {}\;p</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {rfl}{}^{\mathsf  S} \colon  \{x \colon  \mathsf {X}\}">\mathsf {rfl}{}^{\mathsf  S} \colon  \{x \colon  \mathsf {X}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {leq}{}^{\mathsf  S}\;\lparen {}\mathsf {rfl}\;x\rparen {}\;=\;\mathsf {rfl}{}^{\mathsf  D}\;\lparen {}\mathsf {X}{}^{\mathsf  S}\;x\rparen {}"> \to  \mathsf {leq}{}^{\mathsf  S}\;\lparen {}\mathsf {rfl}\;x\rparen {}\;=\;\mathsf {rfl}{}^{\mathsf  D}\;\lparen {}\mathsf {X}{}^{\mathsf  S}\;x\rparen {}</span></li>
+<li><span
+class="katex-math"
+data-display="inline"
+data-tex="\mathsf {trns}{}^{\mathsf  S} \colon  \{x \;y \;z \colon  \mathsf {X}\}">\mathsf {trns}{}^{\mathsf  S} \colon  \{x \;y \;z \colon  \mathsf {X}\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{p \colon  \mathsf {leq}\;x\;y\}">\{p \colon  \mathsf {leq}\;x\;y\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex="\{q \colon  \mathsf {leq}\;y\;z\}">\{q \colon  \mathsf {leq}\;y\;z\}</span> <span
+class="katex-math"
+data-display="inline"
+data-tex=" \to  \mathsf {leq}{}^{\mathsf  S}\;\lparen {}\mathsf {trns}\;x\;y\;z\;p\;q\rparen {}\;=\;\mathsf {trns}{}^{\mathsf  D}\;\lparen {}\mathsf {X}{}^{\mathsf  S}\;x\rparen {}\;\lparen {}\mathsf {X}{}^{\mathsf  S}\;y\rparen {}\;\lparen {}\mathsf {X}{}^{\mathsf  S}\;z\rparen {}\;\lparen {}\mathsf {leq}{}^{\mathsf  S}\;p\rparen {}\;\lparen {}\mathsf {leq}{}^{\mathsf  S}\;q\rparen {}"> \to  \mathsf {leq}{}^{\mathsf  S}\;\lparen {}\mathsf {trns}\;x\;y\;z\;p\;q\rparen {}\;=\;\mathsf {trns}{}^{\mathsf  D}\;\lparen {}\mathsf {X}{}^{\mathsf  S}\;x\rparen {}\;\lparen {}\mathsf {X}{}^{\mathsf  S}\;y\rparen {}\;\lparen {}\mathsf {X}{}^{\mathsf  S}\;z\rparen {}\;\lparen {}\mathsf {leq}{}^{\mathsf  S}\;p\rparen {}\;\lparen {}\mathsf {leq}{}^{\mathsf  S}\;q\rparen {}</span></li></ul></p></div></section></div></section></div></section></footer></article></main></div></body></html>
